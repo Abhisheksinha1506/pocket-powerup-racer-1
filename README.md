@@ -8,6 +8,9 @@ Top-down combat racer with eight power-ups. Concept build: two events, two circu
 
 **Play it:** https://pocket-powerup-racer-1.vercel.app
 
+
+![pocket-powerup-racer-1 Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Car classes and health** — vehicles span Class C through
